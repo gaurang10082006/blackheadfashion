@@ -1,0 +1,32 @@
+[2026-03-05 19:40:22] Received request: POST | Action: register
+[2026-03-05 19:40:22] Redirect param: checkout
+[2026-03-05 23:52:37] Received request: POST | Action: register
+[2026-03-06 19:39:06] Received request: POST | Action: register
+[2026-03-06 19:39:06] Processing registration for: ns0312950@gmail.com
+[2026-03-06 19:39:26] Received request: POST | Action: login
+[2026-03-06 19:39:26] Login successful for: ns0312950@gmail.com | Redirecting to: account
+[2026-03-06 19:41:09] Received request: POST | Action: register
+[2026-03-06 19:41:09] Processing registration for: ns0312950@gmail.com
+[2026-03-06 19:47:36] Received request: POST | Action: register
+[2026-03-06 19:47:36] Register attempt: Name: Nikhil Singh, Email: ns0312950@gmail.com
+[2026-03-06 19:47:36] Processing registration for: ns0312950@gmail.com
+[2026-03-06 19:47:36] Validation failed: Password too short
+[2026-03-06 19:50:10] Received request: POST | Action: register
+[2026-03-06 19:50:10] Register attempt: Name: Nikhil Singh, Email: ns0312950@gmail.com
+[2026-03-06 19:50:10] Processing registration for: ns0312950@gmail.com
+[2026-03-06 19:50:10] Validation failed: Password too short
+[2026-03-06 19:50:28] Received request: POST | Action: register
+[2026-03-06 19:50:28] Register attempt: Name: Nikhil Singh, Email: ns0312950@gmail.com
+[2026-03-06 19:50:28] Processing registration for: ns0312950@gmail.com
+[2026-03-06 19:50:28] Checking if email exists: ns0312950@gmail.com
+[2026-03-06 19:50:28] Email already registered: ns0312950@gmail.com
+[2026-03-06 19:50:55] Received request: POST | Action: register
+[2026-03-06 19:50:55] Register attempt: Name: Nikhil Singh, Email: 24singhn_2@rbunagpur.in
+[2026-03-06 19:50:55] Processing registration for: 24singhn_2@rbunagpur.in
+[2026-03-06 19:50:55] Checking if email exists: 24singhn_2@rbunagpur.in
+[2026-03-06 19:50:55] Hashing password and inserting user...
+[2026-03-06 19:50:55] Registration successful! User ID: 4
+[2026-03-06 19:50:55] Migrating cart for user 4...
+[2026-03-06 19:50:55] Finalizing registration. Redirecting to: products
+[2026-03-11 10:42:52] Received request: POST | Action: login
+[2026-03-11 10:42:52] Login successful for: ns0312950@gmail.com | Redirecting to: home
